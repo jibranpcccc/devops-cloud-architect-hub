@@ -1,5 +1,24 @@
 [
   {
+    "id": "devops-cloud-architect-hub-reddit-15",
+    "title": "r/azure Community",
+    "platform": "Reddit",
+    "category": "Azure Cloud",
+    "memberCount": "160,000+ members",
+    "description": "Comprehensive Microsoft Azure subreddit covering cloud architecture, Entra ID, Azure DevOps, Bicep, and hybrid enterprise deployments.",
+    "joinUrl": "https://www.reddit.com/r/azure/",
+    "tags": [
+      "azure",
+      "microsoft",
+      "cloud",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-08"
+  },
+  {
     "id": "devops-cloud-architect-hub-telegram-14",
     "title": "DevOps Channel Telegram",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-07"
   },
   {
@@ -1100,24 +1119,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "devops-cloud-architect-hub-reddit-15",
-    "title": "r/azure Community",
-    "platform": "Reddit",
-    "category": "Azure Cloud",
-    "memberCount": "160,000+ members",
-    "description": "Comprehensive Microsoft Azure subreddit covering cloud architecture, Entra ID, Azure DevOps, Bicep, and hybrid enterprise deployments.",
-    "joinUrl": "https://www.reddit.com/r/azure/",
-    "tags": [
-      "azure",
-      "microsoft",
-      "cloud",
-      "verified"
-    ],
-    "verified": true,
-    "featured": true,
-    "isTodaysPick": false
   },
   {
     "id": "devops-cloud-architect-hub-discord-16",
