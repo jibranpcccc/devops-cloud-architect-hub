@@ -1,5 +1,24 @@
 [
   {
+    "id": "devops-cloud-architect-hub-reddit-19",
+    "title": "r/ansible Community",
+    "platform": "Reddit",
+    "category": "Ansible Automation",
+    "memberCount": "82,000+ members",
+    "description": "Focus group for Red Hat Ansible automation, playbooks, roles, AWX/Tower administration, and configuration management at scale.",
+    "joinUrl": "https://www.reddit.com/r/ansible/",
+    "tags": [
+      "ansible",
+      "automation",
+      "reddit",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "id": "devops-cloud-architect-hub-discord-18",
     "title": "Grafana Community Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -1176,42 +1195,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "devops-cloud-architect-hub-reddit-19",
-    "title": "r/ansible Community",
-    "platform": "Reddit",
-    "category": "Ansible Automation",
-    "memberCount": "82,000+ members",
-    "description": "Focus group for Red Hat Ansible automation, playbooks, roles, AWX/Tower administration, and configuration management at scale.",
-    "joinUrl": "https://www.reddit.com/r/ansible/",
-    "tags": [
-      "ansible",
-      "automation",
-      "reddit",
-      "verified"
-    ],
-    "verified": true,
-    "featured": true,
-    "isTodaysPick": false
-  },
-  {
-    "id": "devops-cloud-architect-hub-discord-20",
-    "title": "r/ansible Automation & Infrastructure",
-    "platform": "Reddit",
-    "category": "Ansible Automation",
-    "memberCount": "15,000+ members",
-    "description": "Interactive real-time community for Ansible users to share playbooks, debug tasks, and discuss infrastructure automation modules.",
-    "joinUrl": "https://www.reddit.com/r/ansible/",
-    "tags": [
-      "ansible",
-      "automation",
-      "discord",
-      "verified"
-    ],
-    "verified": true,
-    "featured": true,
-    "isTodaysPick": false
   },
   {
     "id": "devops-cloud-architect-hub-telegram-21",
