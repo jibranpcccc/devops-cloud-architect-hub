@@ -1,5 +1,24 @@
 [
   {
+    "id": "devops-cloud-architect-hub-discord-23",
+    "title": "GitLab Community Discord",
+    "platform": "Discord",
+    "category": "DevOps & CI/CD",
+    "memberCount": "20,000+ members",
+    "description": "Real-time hub for GitLab CI/CD pipeline builders, DevOps practitioners, self-hosted runner administrators, and open-source contributors.",
+    "joinUrl": "https://discord.gg/gitlab",
+    "tags": [
+      "gitlab",
+      "cicd",
+      "discord",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-26"
+  },
+  {
     "id": "devops-cloud-architect-hub-reddit-22",
     "title": "r/sre Community",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-22"
   },
   {
@@ -1233,24 +1252,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "devops-cloud-architect-hub-discord-23",
-    "title": "GitLab Community Discord",
-    "platform": "Discord",
-    "category": "DevOps & CI/CD",
-    "memberCount": "20,000+ members",
-    "description": "Real-time hub for GitLab CI/CD pipeline builders, DevOps practitioners, self-hosted runner administrators, and open-source contributors.",
-    "joinUrl": "https://discord.gg/gitlab",
-    "tags": [
-      "gitlab",
-      "cicd",
-      "discord",
-      "verified"
-    ],
-    "verified": true,
-    "featured": true,
-    "isTodaysPick": false
   },
   {
     "id": "devops-cloud-architect-hub-reddit-24",
